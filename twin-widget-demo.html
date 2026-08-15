@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>R. David Orban — widget preview</title>
+<style>
+  :root {
+    --ground: #0b1020;
+    --panel: #121a33;
+    --accent: #5b8cff;
+    --muted: #9aa6c4;
+    --text: #e8ecf7;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--ground);
+    color: var(--text);
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    display: grid;
+    place-items: center;
+    padding: 6vh 5vw;
+  }
+  main { max-width: 46rem; }
+  h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); margin: 0 0 .4rem; letter-spacing: -.02em; }
+  .sub { color: var(--muted); margin: 0 0 2.5rem; }
+  .card {
+    background: var(--panel);
+    border: 1px solid rgba(154, 166, 196, .18);
+    border-radius: 14px;
+    padding: 1.4rem 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .card h2 { font-size: .95rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); margin: 0 0 .6rem; }
+  .card p { margin: 0 0 .6rem; color: var(--muted); }
+  .card p:last-child { margin-bottom: 0; }
+  code {
+    background: rgba(91, 140, 255, .12);
+    border: 1px solid rgba(91, 140, 255, .25);
+    border-radius: 5px;
+    padding: .1rem .35rem;
+    font-size: .88em;
+    color: var(--text);
+  }
+  .hint { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>R. David Orban</h1>
+  <p class="sub">Widget preview, styled to ai.davidorban.com. Nothing here is public.</p>
+
+  <div class="card">
+    <h2>This is the live widget</h2>
+    <p>It talks to <code>twin.davidorban.com</code> over the public internet. No tunnel needed.</p>
+    <p>Note that this local file is not one of the three allowed origins, so the server may
+      refuse it. On davidorban.com or ai.davidorban.com it works.</p>
+  </div>
+
+  <div class="card">
+    <h2>What a visitor gets</h2>
+    <p>Answers drawn only from what you have published: 541 blog posts, 340 talks, 235 months
+      of X, and the book. Every answer carries links a reader can open.</p>
+    <p>Questions the corpus does not cover get a refusal rather than a guess, and that refusal
+      is enforced by the server before the model is ever called.</p>
+    <p>Capped at 20 messages per visitor session and 500 per day.</p>
+  </div>
+
+  <div class="card">
+    <h2>What is exposed</h2>
+    <p>Two paths only: this script, and the widget's chat calls. The admin interface, the
+      documents and the API keys sit on the same process and return 404 from outside.</p>
+    <p>Embedding is limited to davidorban.com, www.davidorban.com and ai.davidorban.com.</p>
+  </div>
+</main>
+
+<!-- The widget. On a live site, data-base-api-url and src point at the public host
+     instead of localhost, and everything else stays as it is. -->
+<script
+  data-embed-id="b9e7bc61-e5a5-4227-b49d-568ea2b2e79c"
+  data-base-api-url="https://twin.davidorban.com/api/embed"
+  data-assistant-name="R. David Orban"
+  data-assistant-bg-color="#121a33"
+  data-user-bg-color="#1f2b4d"
+  data-button-color="#5b8cff"
+  data-brand-image-url=""
+  data-greeting="I am R. David Orban, David's AI twin. I answer from what he has actually published, and I will tell you when I have not found him addressing something rather than guess."
+  data-no-sponsor="true"
+  data-position="bottom-right"
+  data-window-height="640px"
+  data-window-width="420px"
+  data-text-size="14"
+  data-send-message-text="Ask"
+  data-reset-chat-text="Start over"
+  data-default-messages="What do you think of geoengineering?,How do you see human-AGI symbiosis unfolding?,What is your view on radical longevity?"
+  src="https://twin.davidorban.com/embed/anythingllm-chat-widget.min.js">
+</script>
+</body>
+</html>
