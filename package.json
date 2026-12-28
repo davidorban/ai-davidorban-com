@@ -1,0 +1,10 @@
+{
+  "name": "ai-davidorban-com",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tools/test/*.test.mjs",
+    "privacy-gate": "node tools/privacy-gate.mjs",
+    "build:notes": "node tools/build-notes.mjs"
+  }
+}

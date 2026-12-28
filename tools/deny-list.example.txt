@@ -1,0 +1,10 @@
+# Example deny list. Every term here is synthetic.
+#
+# Copy to tools/deny-list.txt (gitignored: the real list is itself private) and replace the
+# terms with the names, companies and projects that must never appear in a published note.
+# One term per line. Matching ignores case, accents and line wrapping, and is by substring,
+# so a short term matches inside longer words.
+
+Acme Rocketry Holdings
+Zoë Exämple
+Project Synthetic Heron
